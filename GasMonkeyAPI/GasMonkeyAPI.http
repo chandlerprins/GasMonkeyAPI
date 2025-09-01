@@ -1,0 +1,6 @@
+@GasMonkeyAPI_HostAddress = http://localhost:5101
+
+GET {{GasMonkeyAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
